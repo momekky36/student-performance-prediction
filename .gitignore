@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+venv/
+.env
+data/_test_data.csv
+models/_test_models/
+outputs/_test_results.csv
